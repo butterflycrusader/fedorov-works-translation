@@ -1,10 +1,13 @@
 # Translation progress — N. F. Fedorov, collected works (EN)
 
-Source PDF: 710 pp.; **PDF page = printed page + 1**.
+**STATUS: COMPLETE.** The whole book is translated: printed pages [1]–711 and the back cover.
+Full text: `Fedorov_Works_EN.md` (also `Fedorov_Works_EN.txt` and `Fedorov_Works_EN.pdf`).
+
+Source PDF: 710 pp. (printed page = PDF page − 1 up to p. 504; the offset shifts later, see section headers).
 Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = printed page);
 `_tools/pairs.sh FIRST_PDF LAST_PDF` (side-by-side page images, used to check italics/verse).
 
-## Done
+## Translated sections (all complete)
 | File | Printed pages | Content |
 |---|---|---|
 | 00a_front_matter_intro_1.md | [1]–16 | Title pages, imprint, Semenova intro (start) |
@@ -69,21 +72,7 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 13_notes_e.md | 695–700 | NOTES to the Letters: to Kozhevnikov (1–31); to various persons (1–12). End of editors' notes |
 | 14_indexes_contents.md | 701–711 | INDEX OF NAMES and SUBJECT INDEX (re-sorted into English order, Russian page numbers kept); CONTENTS; catalogue entry and colophon; back cover |
 
-## Next
+## Status
 COMPLETE. All printed pages [1]–711 and back cover translated. Assembled into Fedorov_Works_EN.md (translator's note + 61 section files in order). Glossary consistency check done: «ученые» rendered "scholars" in a few places corrected to "the learned"; other glossary terms consistent.
 
-Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
-Intro footnotes numbered continuously 1–78 across 00a–00d.
-
-## Remaining sections (printed pages)
-1. Question of Brotherhood: Part I (53) – Part II (95) – Part III (194) – Part IV (313)
-2. Exhibition of 1889 (442) · 3. Supramoralism (473) · 4. Articles on regulation (507)
-5. Critico-philosophical articles (530) · 6. Articles on art (561) · 7. The Museum (575)
-8. Unpublished articles (607) · 9. Letters (638–656)
-
-## Conventions adopted (beyond the glossary)
-- Superscript numerals = Russian editors' note references, kept as `<sup>n</sup>`.
-- отечественность = "fatherliness"; гражданственность = "civic order"; командировка = "temporary mission";
-  сословие = "estate"; патрофикация = "patrofication"; психократия = "psychocracy";
-  смертоносный = "death-dealing"; живоносный = "life-bearing"; воскреситель = "resurrector";
-  небратский = "unbrotherly"; ведомость (Церковные Ведомости) = *Church Gazette*.
+Nothing remains to be translated.
